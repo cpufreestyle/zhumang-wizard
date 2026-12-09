@@ -1,7 +1,7 @@
 <script def>
 {
-  "navigationBarTitleText": "带路",
-  "description": "带路主页，选择避障、读文字、场景描述、指向引导四种视觉辅助模式。",
+  "navigationBarTitleText": "助盲向导",
+  "description": "助盲向导主页，选择避障、读文字、场景描述、指向引导四种视觉辅助模式。",
   "schema": {
     "data": {
       "type": "object",
@@ -45,7 +45,7 @@ export default {
       { id: 'point', label: '④ 指向引导', route: '/pages/point/point', selectedClass: 'menu-item' }
     ]
   },
-  onLoad() { console.log('带路主页加载'); },
+  onLoad() { console.log('助盲向导主页加载'); },
   onShow() { shellInstallKeyboard(this); },
   onHide() { shellRemoveKeyboard(this); },
   onUnload() { shellRemoveKeyboard(this); },
@@ -71,13 +71,13 @@ export default {
     if (dir === 'up' || dir === 'left') i = (i + 3) % 4; else i = (i + 1) % 4;
     this._applySelect(i);
   },
-  handleDoubleTap() { speak('已退出带路'); }
+  handleDoubleTap() { speak('已退出助盲向导'); }
 }
 </script>
 
 <page>
   <view class="container">
-    <text class="title">带路</text>
+    <text class="title">助盲向导</text>
     <text class="instruction">{{status}}</text>
     <text class="gesture-hint">短按：进入选中 ｜ 滑动：切换 ｜ 双击：退出</text>
 
