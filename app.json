@@ -7,7 +7,7 @@
     "pages/point/point"
   ],
   "window": {
-    "navigationBarTitleText": "助盲向导",
+    "navigationBarTitleText": "带路",
     "viewport": {
       "width": "device-width"
     }
