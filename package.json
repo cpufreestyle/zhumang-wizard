@@ -1,0 +1,7 @@
+{
+  "name": "zhumang-wizard",
+  "version": "0.1.0",
+  "description": "助盲向导 - AIUI 智能体，视障出行视觉辅助（避障/读文字/场景描述/指向引导）",
+  "main": "app.js",
+  "dependencies": {}
+}

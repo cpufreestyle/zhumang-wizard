@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/obstacle/obstacle",
+    "pages/read_text/read_text",
+    "pages/scene/scene",
+    "pages/point/point"
+  ],
+  "window": {
+    "navigationBarTitleText": "助盲向导",
+    "viewport": {
+      "width": "device-width"
+    }
+  },
+  "permissions": [
+    "microphone",
+    "network",
+    "audio",
+    "storage",
+    "camera"
+  ]
+}
